@@ -1,0 +1,448 @@
+{
+  "primary": {
+    "n_total": 423,
+    "n_declined_diag": 15,
+    "n_diag_complete": 408,
+    "n_controls_nenhum_only": 240,
+    "control_stats": {
+      "Brightness": {
+        "n": 240,
+        "mean": 5.1417,
+        "sd": 3.712,
+        "median": 4,
+        "q25": 2,
+        "q75": 7
+      },
+      "Pattern": {
+        "n": 240,
+        "mean": 1.7333,
+        "sd": 2.3563,
+        "median": 1,
+        "q25": 0,
+        "q75": 3
+      },
+      "Strobing": {
+        "n": 240,
+        "mean": 3.4375,
+        "sd": 3.4888,
+        "median": 2,
+        "q25": 1,
+        "q75": 5
+      },
+      "IVE": {
+        "n": 240,
+        "mean": 1.9167,
+        "sd": 2.3611,
+        "median": 1,
+        "q25": 0,
+        "q75": 3
+      },
+      "CHYPS_Total": {
+        "n": 240,
+        "mean": 12.2292,
+        "sd": 9.8695,
+        "median": 10,
+        "q25": 5,
+        "q75": 17
+      }
+    },
+    "group_counts": {
+      "ADHD": 48,
+      "Autism": 23,
+      "Distress": 107,
+      "Dyslexia": 5,
+      "Dyspraxia": 0,
+      "Eating_Pathology": 6,
+      "Fear": 47,
+      "Fibromyalgia": 5,
+      "Migraine": 35,
+      "PPPD": 1,
+      "Synaesthesia": 3
+    },
+    "regression_powered_stats": {
+      "Brightness": {
+        "n": 408,
+        "f_stat": 15.637,
+        "df1": 6,
+        "df2": 401,
+        "p_value": 3.776e-16,
+        "r2": 0.1896,
+        "adj_r2": 0.1775,
+        "shapiro_w": 0.983,
+        "shapiro_p": 0.0001,
+        "bp_stat": 17.87,
+        "bp_df": 6,
+        "bp_p": 0.0066,
+        "max_vif": 1.187
+      },
+      "Pattern": {
+        "n": 408,
+        "f_stat": 12.872,
+        "df1": 6,
+        "df2": 401,
+        "p_value": 2.5777e-13,
+        "r2": 0.1615,
+        "adj_r2": 0.1489,
+        "shapiro_w": 0.8562,
+        "shapiro_p": 6.606e-19,
+        "bp_stat": 30.0437,
+        "bp_df": 6,
+        "bp_p": 0,
+        "max_vif": 1.187
+      },
+      "Strobing": {
+        "n": 408,
+        "f_stat": 11.161,
+        "df1": 6,
+        "df2": 401,
+        "p_value": 1.5827e-11,
+        "r2": 0.1431,
+        "adj_r2": 0.1303,
+        "shapiro_w": 0.9499,
+        "shapiro_p": 1.5636e-10,
+        "bp_stat": 20.1895,
+        "bp_df": 6,
+        "bp_p": 0.0026,
+        "max_vif": 1.187
+      },
+      "IVE": {
+        "n": 408,
+        "f_stat": 12.784,
+        "df1": 6,
+        "df2": 401,
+        "p_value": 3.1849e-13,
+        "r2": 0.1606,
+        "adj_r2": 0.148,
+        "shapiro_w": 0.8908,
+        "shapiro_p": 1.8521e-16,
+        "bp_stat": 17.371,
+        "bp_df": 6,
+        "bp_p": 0.008,
+        "max_vif": 1.187
+      }
+    },
+    "regression_all_obs_stats": {
+      "Brightness": {
+        "n": 408,
+        "f_stat": 9.651,
+        "df1": 10,
+        "df2": 397,
+        "p_value": 1.8853e-14,
+        "r2": 0.1956,
+        "adj_r2": 0.1753,
+        "shapiro_w": 0.983,
+        "shapiro_p": 0.0001,
+        "bp_stat": 22.389,
+        "bp_df": 10,
+        "bp_p": 0.0132,
+        "max_vif": 1.22
+      },
+      "Pattern": {
+        "n": 408,
+        "f_stat": 7.902,
+        "df1": 10,
+        "df2": 397,
+        "p_value": 1.2868e-11,
+        "r2": 0.166,
+        "adj_r2": 0.145,
+        "shapiro_w": 0.8604,
+        "shapiro_p": 1.25e-18,
+        "bp_stat": 32.8772,
+        "bp_df": 10,
+        "bp_p": 0.0003,
+        "max_vif": 1.22
+      },
+      "Strobing": {
+        "n": 408,
+        "f_stat": 6.959,
+        "df1": 10,
+        "df2": 397,
+        "p_value": 4.5135e-10,
+        "r2": 0.1491,
+        "adj_r2": 0.1277,
+        "shapiro_w": 0.9476,
+        "shapiro_p": 7.8912e-11,
+        "bp_stat": 21.53,
+        "bp_df": 10,
+        "bp_p": 0.0177,
+        "max_vif": 1.22
+      },
+      "IVE": {
+        "n": 408,
+        "f_stat": 7.85,
+        "df1": 10,
+        "df2": 397,
+        "p_value": 1.5637e-11,
+        "r2": 0.1651,
+        "adj_r2": 0.1441,
+        "shapiro_w": 0.887,
+        "shapiro_p": 9.3843e-17,
+        "bp_stat": 19.6471,
+        "bp_df": 10,
+        "bp_p": 0.0328,
+        "max_vif": 1.22
+      }
+    },
+    "regression_with_sex_stats": {
+      "Brightness": {
+        "n": 405,
+        "f_stat": 18.55,
+        "df1": 7,
+        "df2": 397,
+        "r2": 0.2465,
+        "adj_r2": 0.2332,
+        "p_value": 2.1572e-21
+      },
+      "Pattern": {
+        "n": 405,
+        "f_stat": 16.657,
+        "df1": 7,
+        "df2": 397,
+        "r2": 0.227,
+        "adj_r2": 0.2134,
+        "p_value": 2.7666e-19
+      },
+      "Strobing": {
+        "n": 405,
+        "f_stat": 19.453,
+        "df1": 7,
+        "df2": 397,
+        "r2": 0.2554,
+        "adj_r2": 0.2423,
+        "p_value": 2.204e-22
+      },
+      "IVE": {
+        "n": 405,
+        "f_stat": 18.198,
+        "df1": 7,
+        "df2": 397,
+        "r2": 0.2429,
+        "adj_r2": 0.2296,
+        "p_value": 5.2691e-21
+      }
+    }
+  },
+  "adults_only": {
+    "n_total": 359,
+    "n_declined_diag": 12,
+    "n_diag_complete": 347,
+    "n_controls_nenhum_only": 193,
+    "control_stats": {
+      "Brightness": {
+        "n": 193,
+        "mean": 5.0363,
+        "sd": 3.8111,
+        "median": 4,
+        "q25": 2,
+        "q75": 7
+      },
+      "Pattern": {
+        "n": 193,
+        "mean": 1.7565,
+        "sd": 2.4277,
+        "median": 1,
+        "q25": 0,
+        "q75": 3
+      },
+      "Strobing": {
+        "n": 193,
+        "mean": 3.3679,
+        "sd": 3.5597,
+        "median": 2,
+        "q25": 1,
+        "q75": 5
+      },
+      "IVE": {
+        "n": 193,
+        "mean": 1.8394,
+        "sd": 2.4389,
+        "median": 1,
+        "q25": 0,
+        "q75": 3
+      },
+      "CHYPS_Total": {
+        "n": 193,
+        "mean": 12,
+        "sd": 10.2774,
+        "median": 9,
+        "q25": 4,
+        "q75": 17
+      }
+    },
+    "group_counts": {
+      "ADHD": 43,
+      "Autism": 22,
+      "Distress": 97,
+      "Dyslexia": 5,
+      "Dyspraxia": 0,
+      "Eating_Pathology": 3,
+      "Fear": 43,
+      "Fibromyalgia": 5,
+      "Migraine": 33,
+      "PPPD": 1,
+      "Synaesthesia": 3
+    },
+    "regression_powered_stats": {
+      "Brightness": {
+        "n": 347,
+        "f_stat": 13.938,
+        "df1": 6,
+        "df2": 340,
+        "p_value": 3.4943e-14,
+        "r2": 0.1974,
+        "adj_r2": 0.1832,
+        "shapiro_w": 0.9836,
+        "shapiro_p": 0.0005,
+        "bp_stat": 13.3455,
+        "bp_df": 6,
+        "bp_p": 0.0379,
+        "max_vif": 1.155
+      },
+      "Pattern": {
+        "n": 347,
+        "f_stat": 11.357,
+        "df1": 6,
+        "df2": 340,
+        "p_value": 1.418e-11,
+        "r2": 0.167,
+        "adj_r2": 0.1523,
+        "shapiro_w": 0.8638,
+        "shapiro_p": 6.8964e-17,
+        "bp_stat": 24.7003,
+        "bp_df": 6,
+        "bp_p": 0.0004,
+        "max_vif": 1.155
+      },
+      "Strobing": {
+        "n": 347,
+        "f_stat": 10.264,
+        "df1": 6,
+        "df2": 340,
+        "p_value": 1.8913e-10,
+        "r2": 0.1533,
+        "adj_r2": 0.1384,
+        "shapiro_w": 0.9566,
+        "shapiro_p": 1.3072e-08,
+        "bp_stat": 20.7189,
+        "bp_df": 6,
+        "bp_p": 0.0021,
+        "max_vif": 1.155
+      },
+      "IVE": {
+        "n": 347,
+        "f_stat": 10.556,
+        "df1": 6,
+        "df2": 340,
+        "p_value": 9.4427e-11,
+        "r2": 0.157,
+        "adj_r2": 0.1421,
+        "shapiro_w": 0.8886,
+        "shapiro_p": 3.3021e-15,
+        "bp_stat": 12.9355,
+        "bp_df": 6,
+        "bp_p": 0.0441,
+        "max_vif": 1.155
+      }
+    },
+    "regression_all_obs_stats": {
+      "Brightness": {
+        "n": 347,
+        "f_stat": 8.584,
+        "df1": 10,
+        "df2": 336,
+        "p_value": 1.6676e-12,
+        "r2": 0.2035,
+        "adj_r2": 0.1798,
+        "shapiro_w": 0.983,
+        "shapiro_p": 0.0004,
+        "bp_stat": 16.9721,
+        "bp_df": 10,
+        "bp_p": 0.075,
+        "max_vif": 1.18
+      },
+      "Pattern": {
+        "n": 347,
+        "f_stat": 6.986,
+        "df1": 10,
+        "df2": 336,
+        "p_value": 5.7353e-10,
+        "r2": 0.1721,
+        "adj_r2": 0.1475,
+        "shapiro_w": 0.8675,
+        "shapiro_p": 1.1894e-16,
+        "bp_stat": 25.2641,
+        "bp_df": 10,
+        "bp_p": 0.0049,
+        "max_vif": 1.18
+      },
+      "Strobing": {
+        "n": 347,
+        "f_stat": 6.388,
+        "df1": 10,
+        "df2": 336,
+        "p_value": 5.2186e-09,
+        "r2": 0.1597,
+        "adj_r2": 0.1347,
+        "shapiro_w": 0.9548,
+        "shapiro_p": 7.6647e-09,
+        "bp_stat": 21.8172,
+        "bp_df": 10,
+        "bp_p": 0.0161,
+        "max_vif": 1.18
+      },
+      "IVE": {
+        "n": 347,
+        "f_stat": 6.558,
+        "df1": 10,
+        "df2": 336,
+        "p_value": 2.7797e-09,
+        "r2": 0.1633,
+        "adj_r2": 0.1384,
+        "shapiro_w": 0.8849,
+        "shapiro_p": 1.7992e-15,
+        "bp_stat": 13.9445,
+        "bp_df": 10,
+        "bp_p": 0.1755,
+        "max_vif": 1.18
+      }
+    },
+    "regression_with_sex_stats": {
+      "Brightness": {
+        "n": 344,
+        "f_stat": 16.757,
+        "df1": 7,
+        "df2": 336,
+        "r2": 0.2588,
+        "adj_r2": 0.2433,
+        "p_value": 5.7019e-19
+      },
+      "Pattern": {
+        "n": 344,
+        "f_stat": 15.24,
+        "df1": 7,
+        "df2": 336,
+        "r2": 0.241,
+        "adj_r2": 0.2252,
+        "p_value": 2.5736e-17
+      },
+      "Strobing": {
+        "n": 344,
+        "f_stat": 18.127,
+        "df1": 7,
+        "df2": 336,
+        "r2": 0.2741,
+        "adj_r2": 0.259,
+        "p_value": 1.9471e-20
+      },
+      "IVE": {
+        "n": 344,
+        "f_stat": 16.695,
+        "df1": 7,
+        "df2": 336,
+        "r2": 0.2581,
+        "adj_r2": 0.2426,
+        "p_value": 6.6598e-19
+      }
+    }
+  }
+}
